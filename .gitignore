@@ -1,0 +1,7 @@
+# Служебные файлы 1С и EDT
+*.cf
+*.cfe
+*.epf
+*.erf
+*.dt
+ConfigDumpInfo.xml

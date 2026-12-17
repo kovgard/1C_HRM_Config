@@ -1,0 +1,704 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+	<WindowOpeningMode>LockOwner</WindowOpeningMode>
+	<Group>Vertical</Group>
+	<CommandBarLocation>None</CommandBarLocation>
+	<ShowCommandBar>false</ShowCommandBar>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<Events>
+		<Event name="AfterWrite">ПослеЗаписи</Event>
+		<Event name="OnOpen">ПриОткрытии</Event>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+		<Event name="BeforeWriteAtServer">ПередЗаписьюНаСервере</Event>
+		<Event name="FillCheckProcessingAtServer">ОбработкаПроверкиЗаполненияНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<CommandBar name="ОсновнаяКоманднаяПанель" id="1">
+			<ExtendedTooltip name="ОсновнаяКоманднаяПанельExtendedTooltip" id="485"/>
+			<ChildItems>
+				<Button name="КомандаЗаписатьИЗакрыть" id="513">
+					<Type>CommandBarButton</Type>
+					<DefaultButton>true</DefaultButton>
+					<CommandName>Form.Command.КомандаЗаписатьИЗакрыть</CommandName>
+					<ButtonImportance>Main</ButtonImportance>
+					<ExtendedTooltip name="КомандаЗаписатьИЗакрытьРасширеннаяПодсказка" id="514"/>
+				</Button>
+				<Button name="Отмена" id="20">
+					<Type>CommandBarButton</Type>
+					<SkipOnInput>false</SkipOnInput>
+					<CommandName>Form.StandardCommand.Cancel</CommandName>
+					<ExtendedTooltip name="ОтменаExtendedTooltip" id="487"/>
+				</Button>
+				<Button name="Справка" id="21">
+					<Type>CommandBarButton</Type>
+					<SkipOnInput>false</SkipOnInput>
+					<CommandName>Form.StandardCommand.Help</CommandName>
+					<LocationInCommandBar>InCommandBarAndInAdditionalSubmenu</LocationInCommandBar>
+					<ExtendedTooltip name="СправкаExtendedTooltip" id="488"/>
+				</Button>
+			</ChildItems>
+		</CommandBar>
+		<UsualGroup name="ГруппаОсновное" id="587">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа основное</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа основное</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>HorizontalIfPossible</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаОсновноеРасширеннаяПодсказка" id="588"/>
+			<ChildItems>
+				<CheckBoxField name="ИнтеграцияС1САрхивом" id="521">
+					<DataPath>НаборКонстант.ИнтеграцияС1САрхивом</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Вкл. интеграцию</v8:content>
+						</v8:item>
+					</Title>
+					<TitleLocation>Right</TitleLocation>
+					<CheckBoxType>Switcher</CheckBoxType>
+					<ContextMenu name="ИнтеграцияС1САрхивомКонтекстноеМеню" id="522"/>
+					<ExtendedTooltip name="ИнтеграцияС1САрхивомРасширеннаяПодсказка" id="523"/>
+					<SelectedItemsActionsPanel name="ИнтеграцияС1САрхивомПанельДействийВыделенныхСтрок" id="642"/>
+					<Events>
+						<Event name="OnChange">ИнтеграцияС1САрхивомПриИзменении</Event>
+					</Events>
+				</CheckBoxField>
+				<LabelDecoration name="Отступ2" id="592">
+					<HorizontalStretch>true</HorizontalStretch>
+					<ContextMenu name="Отступ2КонтекстноеМеню" id="593"/>
+					<ExtendedTooltip name="Отступ2РасширеннаяПодсказка" id="594"/>
+				</LabelDecoration>
+				<InputField name="КодДляОбменаСАрхивом" id="527">
+					<DataPath>НаборКонстант.ИнтеграцияС1САрхивомКодБазы</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Код этой базы</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTipRepresentation>Button</ToolTipRepresentation>
+					<MarkRequiredComplete>true</MarkRequiredComplete>
+					<AutoMarkIncomplete>true</AutoMarkIncomplete>
+					<ContextMenu name="КодДляОбменаСАрхивомКонтекстноеМеню" id="528"/>
+					<ExtendedTooltip name="КодДляОбменаСАрхивомРасширеннаяПодсказка" id="529">
+						<Title formatted="false">
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Код базы должен совпадать со значением реквизита "Код" в справочнике "Источники документов" в базе 1С:Архива.</v8:content>
+							</v8:item>
+						</Title>
+					</ExtendedTooltip>
+					<SelectedItemsActionsPanel name="КодДляОбменаСАрхивомПанельДействийВыделенныхСтрок" id="643"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<InputField name="ВерсияФорматаОбменаПоддерживаемая1САрхивом" id="584">
+			<DataPath>НаборКонстант.ВерсияФорматаОбменаПоддерживаемая1САрхивом</DataPath>
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Версия формата</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTipRepresentation>Button</ToolTipRepresentation>
+			<WarningOnEditRepresentation>Show</WarningOnEditRepresentation>
+			<WarningOnEdit>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Контроль версий осуществляется автоматически</v8:content>
+				</v8:item>
+			</WarningOnEdit>
+			<ListChoiceMode>true</ListChoiceMode>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="ВерсияФорматаОбменаПоддерживаемая1САрхивомКонтекстноеМеню" id="585"/>
+			<ExtendedTooltip name="ВерсияФорматаОбменаПоддерживаемая1САрхивомРасширеннаяПодсказка" id="586">
+				<Title formatted="false">
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Максимальная версия формата, поддерживаемая 1С:Архивом.
+
+Контроль версий осуществляется автоматически, но при необходимости можно поменять значение вручную. Например, автоматически не отслеживается откат обновления 1С:Архива (переход с новой версии на старую).</v8:content>
+					</v8:item>
+				</Title>
+			</ExtendedTooltip>
+			<SelectedItemsActionsPanel name="ВерсияФорматаОбменаПоддерживаемая1САрхивомПанельДействийВыделенныхСтрок" id="644"/>
+		</InputField>
+		<Pages name="ГруппаСтраницы" id="595">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа страницы</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа страницы</v8:content>
+				</v8:item>
+			</ToolTip>
+			<ExtendedTooltip name="ГруппаСтраницыРасширеннаяПодсказка" id="596"/>
+			<ChildItems>
+				<Page name="СтраницаТранспорт" id="597">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Транспорт обмена</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Страница транспорт</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Vertical</Group>
+					<ScrollOnCompress>false</ScrollOnCompress>
+					<ExtendedTooltip name="СтраницаТранспортРасширеннаяПодсказка" id="598"/>
+					<ChildItems>
+						<RadioButtonField name="ВидТранспортаСетевойКаталог" id="607">
+							<DataPath>НаборКонстант.ИнтеграцияС1САрхивомВидТранспорта</DataPath>
+							<TitleLocation>None</TitleLocation>
+							<RadioButtonType>Auto</RadioButtonType>
+							<ChoiceList>
+								<xr:Item>
+									<xr:Presentation/>
+									<xr:CheckState>0</xr:CheckState>
+									<xr:Value xsi:type="FormChoiceListDesTimeValue">
+										<Presentation>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Общий сетевой каталог</v8:content>
+											</v8:item>
+										</Presentation>
+										<Value xsi:type="xr:DesignTimeRef">Enum.ВидыТранспортаДляОбменаС1САрхивом.EnumValue.ОбщийКаталог</Value>
+									</xr:Value>
+								</xr:Item>
+							</ChoiceList>
+							<ContextMenu name="ВидТранспортаСетевойКаталогКонтекстноеМеню" id="608"/>
+							<ExtendedTooltip name="ВидТранспортаСетевойКаталогРасширеннаяПодсказка" id="609"/>
+							<SelectedItemsActionsPanel name="ВидТранспортаСетевойКаталогПанельДействийВыделенныхСтрок" id="645"/>
+							<Events>
+								<Event name="OnChange">ВидТранспортаСетевойКаталогПриИзменении</Event>
+							</Events>
+						</RadioButtonField>
+						<UsualGroup name="ГруппаКаталог" id="633">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа каталог</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа каталог</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>AlwaysHorizontal</Group>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаКаталогРасширеннаяПодсказка" id="634"/>
+							<ChildItems>
+								<LabelDecoration name="Отступ3" id="630">
+									<Width>1</Width>
+									<ContextMenu name="Отступ3КонтекстноеМеню" id="631"/>
+									<ExtendedTooltip name="Отступ3РасширеннаяПодсказка" id="632"/>
+								</LabelDecoration>
+								<InputField name="ИнтеграцияС1САрхивомКаталог" id="524">
+									<DataPath>НаборКонстант.ИнтеграцияС1САрхивомКаталог</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Каталог</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTipRepresentation>Button</ToolTipRepresentation>
+									<ChoiceButton>true</ChoiceButton>
+									<OpenButton>true</OpenButton>
+									<InputHint>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>\\Servername\Folder\</v8:content>
+										</v8:item>
+									</InputHint>
+									<ContextMenu name="ИнтеграцияС1САрхивомКаталогКонтекстноеМеню" id="525"/>
+									<ExtendedTooltip name="ИнтеграцияС1САрхивомКаталогРасширеннаяПодсказка" id="526"/>
+									<SelectedItemsActionsPanel name="ИнтеграцияС1САрхивомКаталогПанельДействийВыделенныхСтрок" id="646"/>
+									<Events>
+										<Event name="StartChoice">ИнтеграцияС1САрхивомКаталогНачалоВыбора</Event>
+										<Event name="Opening">ИнтеграцияС1САрхивомКаталогОткрытие</Event>
+									</Events>
+								</InputField>
+							</ChildItems>
+						</UsualGroup>
+						<RadioButtonField name="ВидТранспортаFTPСервер" id="610">
+							<DataPath>НаборКонстант.ИнтеграцияС1САрхивомВидТранспорта</DataPath>
+							<TitleLocation>None</TitleLocation>
+							<RadioButtonType>Auto</RadioButtonType>
+							<ChoiceList>
+								<xr:Item>
+									<xr:Presentation/>
+									<xr:CheckState>0</xr:CheckState>
+									<xr:Value xsi:type="FormChoiceListDesTimeValue">
+										<Presentation>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Каталог на FTP-сервере</v8:content>
+											</v8:item>
+										</Presentation>
+										<Value xsi:type="xr:DesignTimeRef">Enum.ВидыТранспортаДляОбменаС1САрхивом.EnumValue.FTPСервер</Value>
+									</xr:Value>
+								</xr:Item>
+							</ChoiceList>
+							<ContextMenu name="ВидТранспортаFTPСерверКонтекстноеМеню" id="611"/>
+							<ExtendedTooltip name="ВидТранспортаFTPСерверРасширеннаяПодсказка" id="612"/>
+							<SelectedItemsActionsPanel name="ВидТранспортаFTPСерверПанельДействийВыделенныхСтрок" id="647"/>
+							<Events>
+								<Event name="OnChange">ВидТранспортаFTPСерверПриИзменении</Event>
+							</Events>
+						</RadioButtonField>
+						<UsualGroup name="ГруппаFTP" id="635">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа FTP</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа FTP</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>AlwaysHorizontal</Group>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаFTPРасширеннаяПодсказка" id="636"/>
+							<ChildItems>
+								<LabelDecoration name="Отступ4" id="637">
+									<Width>1</Width>
+									<ContextMenu name="Отступ4КонтекстноеМеню" id="638"/>
+									<ExtendedTooltip name="Отступ4РасширеннаяПодсказка" id="639"/>
+								</LabelDecoration>
+								<UsualGroup name="ГруппаПараметрыПодключенияFTP" id="622">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа параметры подключения FTP</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа параметры подключения FTP</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Group>Vertical</Group>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ГруппаПараметрыПодключенияFTPРасширеннаяПодсказка" id="623"/>
+									<ChildItems>
+										<InputField name="ИнтеграцияС1САрхивомАдресFTP" id="613">
+											<DataPath>НаборКонстант.ИнтеграцияС1САрхивомАдресFTP</DataPath>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Адрес каталога</v8:content>
+												</v8:item>
+											</Title>
+											<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+											<ContextMenu name="ИнтеграцияС1САрхивомАдресFTPКонтекстноеМеню" id="614"/>
+											<ExtendedTooltip name="ИнтеграцияС1САрхивомАдресFTPРасширеннаяПодсказка" id="615"/>
+											<SelectedItemsActionsPanel name="ИнтеграцияС1САрхивомАдресFTPПанельДействийВыделенныхСтрок" id="648"/>
+										</InputField>
+										<UsualGroup name="ГруппаПортРежим" id="640">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Группа порт режим</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Группа порт режим</v8:content>
+												</v8:item>
+											</ToolTip>
+											<Group>HorizontalIfPossible</Group>
+											<Representation>None</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="ГруппаПортРежимРасширеннаяПодсказка" id="641"/>
+											<ChildItems>
+												<InputField name="ИнтеграцияС1САрхивомПортFTP" id="624">
+													<DataPath>НаборКонстант.ИнтеграцияС1САрхивомПортFTP</DataPath>
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Порт</v8:content>
+														</v8:item>
+													</Title>
+													<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+													<ContextMenu name="ИнтеграцияС1САрхивомПортFTPКонтекстноеМеню" id="625"/>
+													<ExtendedTooltip name="ИнтеграцияС1САрхивомПортFTPРасширеннаяПодсказка" id="626"/>
+													<SelectedItemsActionsPanel name="ИнтеграцияС1САрхивомПортFTPПанельДействийВыделенныхСтрок" id="649"/>
+												</InputField>
+											</ChildItems>
+										</UsualGroup>
+										<InputField name="ИнтеграцияС1САрхивомПользовательFTP" id="616">
+											<DataPath>НаборКонстант.ИнтеграцияС1САрхивомПользовательFTP</DataPath>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Пользователь</v8:content>
+												</v8:item>
+											</Title>
+											<Width>20</Width>
+											<HorizontalStretch>false</HorizontalStretch>
+											<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+											<ContextMenu name="ИнтеграцияС1САрхивомПользовательFTPКонтекстноеМеню" id="617"/>
+											<ExtendedTooltip name="ИнтеграцияС1САрхивомПользовательFTPРасширеннаяПодсказка" id="618"/>
+											<SelectedItemsActionsPanel name="ИнтеграцияС1САрхивомПользовательFTPПанельДействийВыделенныхСтрок" id="650"/>
+										</InputField>
+										<InputField name="ПарольПользователяFTPСервера" id="619">
+											<DataPath>ПарольПользователяFTPСервера</DataPath>
+											<Width>20</Width>
+											<HorizontalStretch>false</HorizontalStretch>
+											<PasswordMode>true</PasswordMode>
+											<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+											<ContextMenu name="ПарольПользователяFTPСервераКонтекстноеМеню" id="620"/>
+											<ExtendedTooltip name="ПарольПользователяFTPСервераРасширеннаяПодсказка" id="621"/>
+											<SelectedItemsActionsPanel name="ПарольПользователяFTPСервераПанельДействийВыделенныхСтрок" id="651"/>
+										</InputField>
+										<CheckBoxField name="ИнтеграцияС1САрхивомПассивныйРежимFTP" id="627">
+											<DataPath>НаборКонстант.ИнтеграцияС1САрхивомПассивныйРежимFTP</DataPath>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Пассивный режим</v8:content>
+												</v8:item>
+											</Title>
+											<TitleLocation>Right</TitleLocation>
+											<ContextMenu name="ИнтеграцияС1САрхивомПассивныйРежимFTPКонтекстноеМеню" id="628"/>
+											<ExtendedTooltip name="ИнтеграцияС1САрхивомПассивныйРежимFTPРасширеннаяПодсказка" id="629"/>
+											<SelectedItemsActionsPanel name="ИнтеграцияС1САрхивомПассивныйРежимFTPПанельДействийВыделенныхСтрок" id="652"/>
+										</CheckBoxField>
+									</ChildItems>
+								</UsualGroup>
+							</ChildItems>
+						</UsualGroup>
+					</ChildItems>
+				</Page>
+				<Page name="СтраницаПрочее" id="599">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Прочее</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Страница прочее</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Vertical</Group>
+					<ScrollOnCompress>false</ScrollOnCompress>
+					<ExtendedTooltip name="СтраницаПрочееРасширеннаяПодсказка" id="600"/>
+					<ChildItems>
+						<UsualGroup name="ГруппаРазбивкаПакетов" id="573">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа разбивка пакетов</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа разбивка пакетов</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>AlwaysHorizontal</Group>
+							<Behavior>Usual</Behavior>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаРазбивкаПакетовРасширеннаяПодсказка" id="574"/>
+							<ChildItems>
+								<LabelDecoration name="Декорация2" id="575">
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>При выгрузке разбивать пакеты по</v8:content>
+										</v8:item>
+									</Title>
+									<ContextMenu name="Декорация2КонтекстноеМеню" id="576"/>
+									<ExtendedTooltip name="Декорация2РасширеннаяПодсказка" id="577"/>
+								</LabelDecoration>
+								<InputField name="МаксимальноеКоличествоДокументовВПакетеДля1САрхива" id="567">
+									<DataPath>НаборКонстант.МаксимальноеКоличествоДокументовВПакетеДля1САрхива</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Разбивать пакеты по</v8:content>
+										</v8:item>
+									</Title>
+									<TitleLocation>None</TitleLocation>
+									<Width>5</Width>
+									<ContextMenu name="МаксимальноеКоличествоДокументовВПакетеДля1САрхиваКонтекстноеМеню" id="568"/>
+									<ExtendedTooltip name="МаксимальноеКоличествоДокументовВПакетеДля1САрхиваРасширеннаяПодсказка" id="569"/>
+									<SelectedItemsActionsPanel name="МаксимальноеКоличествоДокументовВПакетеДля1САрхиваПанельДействийВыделенныхСтрок" id="653"/>
+								</InputField>
+								<LabelDecoration name="Декорация3" id="578">
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>документов</v8:content>
+										</v8:item>
+									</Title>
+									<ContextMenu name="Декорация3КонтекстноеМеню" id="579"/>
+									<ExtendedTooltip name="Декорация3РасширеннаяПодсказка" id="580"/>
+								</LabelDecoration>
+							</ChildItems>
+						</UsualGroup>
+						<CheckBoxField name="ПодтверждатьОтправкуПакетовВ1САрхив" id="581">
+							<DataPath>НаборКонстант.ПодтверждатьОтправкуПакетовВ1САрхив</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Подтверждать отправку пакетов</v8:content>
+								</v8:item>
+							</Title>
+							<TitleLocation>Right</TitleLocation>
+							<ToolTipRepresentation>Button</ToolTipRepresentation>
+							<ContextMenu name="ПодтверждатьОтправкуПакетовВ1САрхивКонтекстноеМеню" id="582"/>
+							<ExtendedTooltip name="ПодтверждатьОтправкуПакетовВ1САрхивРасширеннаяПодсказка" id="583">
+								<Title formatted="true">
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Если флаг установлен, пакеты будут создаваться в статусе &lt;b&gt;Не&lt;/&gt;&lt;b&gt; &lt;/&gt;&lt;b&gt;готов&lt;/&gt;&lt;b&gt; &lt;/&gt;&lt;b&gt;к&lt;/&gt;&lt;b&gt; &lt;/&gt;&lt;b&gt;выгрузке&lt;/&gt;. Пользователь с ролью &lt;b&gt;Администрирование&lt;/&gt;&lt;b&gt; &lt;/&gt;&lt;b&gt;обмена&lt;/&gt;&lt;b&gt; &lt;/&gt;&lt;b&gt;с&lt;/&gt;&lt;b&gt; &lt;/&gt;&lt;b&gt;1С:Архивом&lt;/&gt; должен будет подтвердить отправку, установив статус &lt;b&gt;Готов&lt;/&gt;&lt;b&gt; &lt;/&gt;&lt;b&gt;к&lt;/&gt;&lt;b&gt; &lt;/&gt;&lt;b&gt;выгрузке &lt;/&gt;вручную.</v8:content>
+									</v8:item>
+								</Title>
+							</ExtendedTooltip>
+							<SelectedItemsActionsPanel name="ПодтверждатьОтправкуПакетовВ1САрхивПанельДействийВыделенныхСтрок" id="654"/>
+						</CheckBoxField>
+						<LabelDecoration name="Отступ1" id="570">
+							<ContextMenu name="Отступ1КонтекстноеМеню" id="571"/>
+							<ExtendedTooltip name="Отступ1РасширеннаяПодсказка" id="572"/>
+						</LabelDecoration>
+						<UsualGroup name="ГруппаПубликацияАрхиваНаВебСервере" id="555">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Публикация 1С:Архива на web-сервере</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа публикация архива на веб сервере</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>Vertical</Group>
+							<Behavior>Usual</Behavior>
+							<Representation>None</Representation>
+							<ThroughAlign>DontUse</ThroughAlign>
+							<ExtendedTooltip name="ГруппаПубликацияАрхиваНаВебСервереРасширеннаяПодсказка" id="556"/>
+							<ChildItems>
+								<InputField name="АдресПубликации1САрхива" id="515">
+									<DataPath>НаборКонстант.АдресПубликации1САрхива</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Адрес</v8:content>
+										</v8:item>
+									</Title>
+									<InputHint>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>http://Servername/Archive</v8:content>
+										</v8:item>
+									</InputHint>
+									<ContextMenu name="АдресПубликации1САрхиваКонтекстноеМеню" id="516"/>
+									<ExtendedTooltip name="АдресПубликации1САрхиваРасширеннаяПодсказка" id="517"/>
+									<SelectedItemsActionsPanel name="АдресПубликации1САрхиваПанельДействийВыделенныхСтрок" id="655"/>
+								</InputField>
+								<InputField name="ИмяПользователя1САрхива" id="518">
+									<DataPath>НаборКонстант.ИмяПользователя1САрхива</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Пользователь</v8:content>
+										</v8:item>
+									</Title>
+									<InputHint>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Администратор</v8:content>
+										</v8:item>
+									</InputHint>
+									<ContextMenu name="ИмяПользователя1САрхиваКонтекстноеМеню" id="519"/>
+									<ExtendedTooltip name="ИмяПользователя1САрхиваРасширеннаяПодсказка" id="520"/>
+									<SelectedItemsActionsPanel name="ИмяПользователя1САрхиваПанельДействийВыделенныхСтрок" id="656"/>
+								</InputField>
+								<InputField name="ПарольПользователяВебСервиса" id="557">
+									<DataPath>ПарольПользователяВебСервиса</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Пароль</v8:content>
+										</v8:item>
+									</Title>
+									<PasswordMode>true</PasswordMode>
+									<ContextMenu name="ПарольПользователяВебСервисаКонтекстноеМеню" id="558"/>
+									<ExtendedTooltip name="ПарольПользователяВебСервисаРасширеннаяПодсказка" id="559"/>
+									<SelectedItemsActionsPanel name="ПарольПользователяВебСервисаПанельДействийВыделенныхСтрок" id="657"/>
+								</InputField>
+								<Button name="ПроверитьВебСервис" id="565">
+									<Type>UsualButton</Type>
+									<GroupHorizontalAlign>Right</GroupHorizontalAlign>
+									<CommandName>Form.Command.ПроверитьВебСервис</CommandName>
+									<ExtendedTooltip name="ПроверитьВебСервисРасширеннаяПодсказка" id="566"/>
+								</Button>
+							</ChildItems>
+						</UsualGroup>
+					</ChildItems>
+				</Page>
+			</ChildItems>
+		</Pages>
+		<UsualGroup name="ГруппаСдвигВправо" id="551">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа сдвиг вправо</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа сдвиг вправо</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>HorizontalIfPossible</Group>
+			<Behavior>Usual</Behavior>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаСдвигВправоРасширеннаяПодсказка" id="552"/>
+			<ChildItems>
+				<UsualGroup name="ГруппаВертикальнаяГруппировка" id="535">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа вертикальная группировка</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа вертикальная группировка</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Vertical</Group>
+					<Behavior>Usual</Behavior>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаВертикальнаяГруппировкаРасширеннаяПодсказка" id="536"/>
+				</UsualGroup>
+			</ChildItems>
+		</UsualGroup>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="НаборКонстант" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Набор констант</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:ConstantsSet</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+		</Attribute>
+		<Attribute name="ПарольПользователяВебСервиса" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Пароль пользователя веб сервиса</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ПарольПользователяFTPСервера" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Пароль</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ЭтоСерверWindows" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Это сервер Windows</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="КомандаЗаписатьИЗакрыть" id="11">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сохранить настройки</v8:content>
+				</v8:item>
+			</Title>
+			<Action>КомандаЗаписатьИЗакрыть</Action>
+			<ModifiesSavedData>true</ModifiesSavedData>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="ПроверитьВебСервис" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Проверить подключение</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Проверить подключение к веб-сервису ArchiveDocuments</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ПроверитьВебСервис</Action>
+			<Representation>TextPicture</Representation>
+		</Command>
+	</Commands>
+</Form>
